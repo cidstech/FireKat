@@ -74,6 +74,8 @@ not in this repository. The first build creates `keys/`: back it up and never pu
 
 ## Credits and licences
 
+FireKat's own code is by Cidstech and Claude Opus 5.6, under the [Mozilla Public License 2.0](LICENSE). Bundled parts keep their own licences:
+
 - **Mozilla**: Gecko, GeckoView and the original Kit artwork, [MPL 2.0](https://www.mozilla.org/MPL/2.0/). The files in `art/`,
   `app/src/roots` and `app/src/p162/org` derive from Mozilla's and stay under MPL 2.0
 - **[Basket5125](https://github.com/Basket5125/Gecko-Browser/tree/v1.0-beta.3/engine)**: the engine port to Android 4.1+, MPL 2.0. None of that project's GPL app code is used
