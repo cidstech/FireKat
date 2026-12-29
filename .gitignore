@@ -1,0 +1,8 @@
+.DS_Store
+build/
+build-cache/
+keys/
+engine/
+*.apk
+*.jks
+__pycache__/

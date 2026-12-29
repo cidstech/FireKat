@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="omnibox" type="id"/>
+    <string name="app_name">FireKat</string>
+    <string name="unwrapping">Unwrapping Gecko %1$s\u2026 %2$d%%\nThis only happens once.</string>
+    <string name="optimizing">Almost there. Older devices can take a minute here.</string>
+    <string name="retry">Try again</string>
+    <string name="graft_failed">Kit couldn\'t load the engine on this device. Please report this along with a logcat.</string>
+    <string name="no_engine">This build has no engine for Android %1$s on %2$s.</string>
+    <style name="FireKat" parent="android:Theme.Holo.Light.NoActionBar"/>
+    <style name="FireKat.Bar" parent="android:Theme.Holo.Light"/>
+</resources>
